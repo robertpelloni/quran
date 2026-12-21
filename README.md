@@ -32,8 +32,8 @@ generation follows bible4's rule. Fidelity firewall throughout:
 base-text quotations and §3 rewrites keep their disciplined
 form; intensification lives in framing and commentary only.
 
-## Rulings Robert owes (detail in ORIGINS.md §3 and §5)
+## Rulings — DECIDED Dec 20, 2026 (full record in ORIGINS.md §7)
 
-- (a) Translation base — Pickthall (1930, pending PD verification) recommended; Palmer (1880) fallback
-- (b) Surah ordering — traditional recommended, chronology in the apparatus
-- (c) Registry continuity — the ladder-wide question, answered first here
+- Base: **Pickthall (1930)** — US public domain verified at adoption (published 1930; §304 term expired Jan 1, 2026); the 1930 wording is the base
+- Ordering: **traditional Uthmanic**; chronology in the apparatus
+- Registry: **ONE registry across canons** (ladder-wide)

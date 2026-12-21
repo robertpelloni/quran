@@ -133,9 +133,10 @@ translation candidates, and the rulings Robert owes.
    five-section units, disagreements kept as data, the
    primitive registry extended only when a passage proves a
    category missing (and flagged with its proving passage).
-   Whether this book's canon shares the bible2 registry or
-   starts its own is Robert's registry-continuity ruling —
-   do not assume it.
+   The registry-continuity ruling is DECIDED (Dec 20, 2026):
+   ONE registry across canons — this book's canon extends the
+   bible2 primitive registry; additions are flagged with their
+   proving passages as usual.
 3. **Translation honesty.** Quote §2 material only from the
    base Robert rules. Public-domain status claims in
    ORIGINS.md are stated as of Dec 20, 2026 and are re-verified

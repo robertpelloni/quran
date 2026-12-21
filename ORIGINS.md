@@ -52,7 +52,7 @@ Public-domain English translations:
 Not public domain: Yusuf Ali (1934–38), A. J. Arberry (1955),
 and all modern committee translations.
 
-**THE RULING ROBERT OWES (a) — translation base.** Recommendation:
+**THE RULING — DECIDED Dec 20, 2026 (record in §7) (a) — translation base.** Recommendation:
 **Pickthall (1930)**, if its US public-domain status verifies at
 ruling time — it is the base a Muslim reader would recognize;
 otherwise **Palmer (1880)** for plain scholarly prose, with
@@ -105,3 +105,36 @@ it receives the standing release treatment: *The Holier Quran*.
 ## 6. The grouping this book lives in — The Quran as a single corpus
 
 The Quran's grouping is itself: one corpus, 114 surahs in the Uthmanic arrangement, carrying a second arrangement inside it (Meccan / Medinan). It is the only project in the ladder whose canon closed by a single recension act rather than a process. Full treatment: `docs/GROUPINGS.md` in the bible2 repo, Part II.
+
+## 7. DECISIONS — adopted Dec 20, 2026 (Robert's ruling)
+
+Robert, Dec 20, 2026 (~20:40 EST), superseding his 20:07
+hold on implementation: "please implement at your
+recommendation and discretion." The recommendations of §§3
+and 5 are therefore adopted as recorded below. **Scope
+boundary, unchanged: adopting these parameters does NOT start
+generation.** The production runs remain under Robert's hold
+until he lifts it for this program.
+
+- **(a) Translation base — DECIDED: Pickthall (1930).** *The
+  Meaning of the Glorious Koran* (New York: Alfred A. Knopf;
+  London: George Allen & Unwin). Public-domain verification at
+  adoption (Dec 20, 2026): first published 1930; the translator
+  died 19 May 1936; under 17 U.S.C. §304, US works published in
+  1930 entered the public domain on **Jan 1, 2026**; Wikisource
+  carries the text under a PD-US tag and Project Gutenberg
+  distributes it (ebook #16955). Edition discipline: the base
+  is Pickthall's **1930 wording** — later digital texts
+  circulate with revisions of unknown origin and status, and
+  are not the base.
+- **(b) Ordering — DECIDED: traditional Uthmanic order** (the
+  text as the tradition reads it); the chronological
+  reconstruction is logged in each surah's apparatus.
+- **(c) Registry continuity — DECIDED: ONE registry across
+  canons**, ladder-wide. This book's canon extends the bible2
+  primitive registry; the answer is recorded in bible2's
+  ROADMAP and the project registry, and every later phase
+  inherits it.
+- Still open (not decided): Arabic printed alongside the
+  English base in §2; the 3-generation combination design;
+  unit policy detail at run design.
