@@ -101,3 +101,7 @@ it receives the standing release treatment: *The Holier Quran*.
 - Whether §2 quotations print the Arabic alongside the English
   base (the Bible line never faced the question; the Quran's
   recitation-first nature argues it should be asked).
+
+## 6. The grouping this book lives in — The Quran as a single corpus
+
+The Quran's grouping is itself: one corpus, 114 surahs in the Uthmanic arrangement, carrying a second arrangement inside it (Meccan / Medinan). It is the only project in the ladder whose canon closed by a single recension act rather than a process. Full treatment: `docs/GROUPINGS.md` in the bible2 repo, Part II.
