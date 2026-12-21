@@ -50,3 +50,14 @@ the parameters DECIDED Dec 20, 2026 (see `ORIGINS.md` §7):
   root, honest edition statement, GitHub Release, and full-text
   publication on robertpelloni.com under the publish-when-ready
   directive. No release ahead of completion.
+
+## Length standard (program-wide ruling, Dec 21, 2026)
+
+**Robert (main chat, Dec 21, 2026 ~07:01 EST, verbatim):
+"great apply shorter rule to all bible2-4 works and other
+builds, make them all shorter"** — the shorter/tiered
+principle governs this production: minor units at the short
+band (~400–800 words), major units up to the halved band
+(~750–1,500 words); intensity over sprawl. Surah 1 was built
+before the ruling at the method's original scale; production
+from Surah 2 forward runs at the tiered standard.
