@@ -1,50 +1,51 @@
-# quran
+# quran — The Holier Quran (in production)
 
-Phase 2 of the holy-books ladder (commissioned Dec 16, 2026): the Quran reduced, rewritten, and carried through the bible2 → 2.5 → 3 → 4 generations, to be released on completion as *The Holier Quran*.
+*Documentation rewritten Dec 29, 2026 — current status and
+scope. Rulings quoted below are verbatim and stand as
+recorded.*
 
-**Tradition:** Islam · **Status: IN PRODUCTION, Dec 21, 2026** —
-Robert lifted the hold for the holy-books program ("complete all
-release all," Dec 21, 2026 ~00:46 EST; start word ~01:04 EST).
-Production runs the decided parameters: Pickthall (1930) base,
-Uthmanic order, one registry across canons. Progress:
-**1 of 114 surahs closed** (Al-Fatiha, the pilot).
+The Quran reduced and rewritten on the same primitive method
+as bible2 — one registry of primitives across canons —
+commissioned by Robert Pelloni Dec 16, 2026 ("bible2 keep
+going full thing and then do the quran why not"). On
+completion it is released as *The Holier Quran* and
+published in full; then carried through its own 2.5 → 3 → 4
+generations on the family pattern.
 
-## Contents
+## Status: IN PRODUCTION — currently paused
 
-- `source/pickthall.md` — the base text, extracted and verified
-  (6,236 verses, 114/114 surah counts matching).
-- `docs/METHOD.md` — the bible2 method as applied here: unit
-  policy, the five-section form, the one-registry rule.
-- `docs/PRIMITIVES-ANNEX.md` — the Quran's evidence log against
-  the shared registry.
-- `surahs/` — the production: one folder per surah (index +
-  units), in Uthmanic order.
-- `MASTER-SUMMARY.md` — every closed surah's close + trivia,
-  compiled in order.
-- `ORIGINS.md` — the founding dossier: the book's origin,
-  original language(s) and earliest witnesses, public-domain
-  translation candidates of record, the base-text ruling
-  Robert owes, and how the book enters the process.
-- `BUILDER-PROMPT.md` — the canonical builder prompt (v3) with
-  this project's appendix.
-- `prompts.txt` — the canonical builder prompt v3, byte-identical
-  (13,446 B, SHA-256 33c2adec2c05d3bdb87b05061deee4af519aa06ceed6b3f7d92422ca3f9f2340).
+- **Base text:** M. M. Pickthall's 1930 translation (the
+  1930 wording; public domain), extracted from Project
+  Gutenberg eBook #16955 into `source/pickthall.md` and
+  verified: **6,236 verses; all 114 surahs match the
+  standard Uthmanic verse counts**. Traditional Uthmanic
+  order. Method: `docs/METHOD.md`; the registry evidence
+  log: `docs/PRIMITIVES-ANNEX.md`.
+- **Surah 1 (Al-Fatiha): COMPLETE** — `surahs/001-al-fatiha/`
+  in the five-section form, with trivia labeled VERIFIED /
+  SPLIT / TRADITION. The shared primitive registry held on
+  its first cross-canon test; no addition.
+- **Next: Surah 2 (Al-Baqarah, 286 verses)**, unitized by
+  its own thematic movements, in verified batches.
+- **The production rotation (Retelling ↔ Quran) is
+  authorized but currently paused** — it resumes on
+  Robert's word (his cycle-allocation call), documented
+  here as awaiting his word, not as abandoned. The Quran
+  stands at the head of the holy-books ladder queue.
+- Presentation page: https://robertpelloni.com/quran/
+- Print editions are on HOLD until revenue/lift.
 
-## The process (when the hold lifts)
+## The method (summary; `docs/METHOD.md` governs)
 
-The bible2 method, unchanged: one folder per unit, five sections
-per unit — (1) source range, (2) reduction to the primitive
-registry, (3) rewrite built only from the reduction,
-(4) disagreements / tensions kept as data, never harmonized,
-(5) new primitives proposed. The 2.5 generation adds the trivia
-layer (the argued-over passages) at the 1,000× register; the 3
-generation combines with the NNT apparatus at 10,000×; the 4
-generation follows bible4's rule. Fidelity firewall throughout:
-base-text quotations and §3 rewrites keep their disciplined
-form; intensification lives in framing and commentary only.
+Surah-as-book; thematic-movement units (short surahs one
+unit, long surahs divided by their own movements); the
+five-section unit form (source range, reduction, rewrite,
+disagreements kept as data — never harmonized — new
+primitives proposed); trivia discipline as in bible2; ONE
+primitive registry across canons; the program-wide
+condensation standard (minor units ~400–800 words, major
+units up to ~750–1,500; condensation governs — nothing
+load-bearing is cut to hit a number).
 
-## Rulings — DECIDED Dec 20, 2026 (full record in ORIGINS.md §7)
-
-- Base: **Pickthall (1930)** — US public domain verified at adoption (published 1930; §304 term expired Jan 1, 2026); the 1930 wording is the base
-- Ordering: **traditional Uthmanic**; chronology in the apparatus
-- Registry: **ONE registry across canons** (ladder-wide)
+A work of United Beats Technology Company (United Beats
+LLC). By Robert Pelloni.
